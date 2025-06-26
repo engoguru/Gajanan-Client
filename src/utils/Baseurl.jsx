@@ -1,0 +1,1 @@
+export const Base_url ="https://0aa2-106-219-157-69.ngrok-free.app/api/auth"
