@@ -1,1 +1,3 @@
-export const Base_url ="https://0aa2-106-219-157-69.ngrok-free.app/api/auth"
+// src/utils/Baseurl.js
+// export const Base_url = "https://api.gajananskilltech.com"
+export const Base_url = "http://localhost:4568"

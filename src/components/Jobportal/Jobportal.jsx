@@ -9,12 +9,12 @@ const JobPortalUI = () => {
                 Trusted by <span className="font-bold">900+ businesses</span> our solutions excel across diverse sectors.
 
                 <div className='grid grid-cols-6 place-items-center mt-7 max-w-7xl mx-auto  gap-4'>
-                    <img src='https://gajananskilltech.com/assets/client1-DQm5_JKM.png' alt='' className='w-24 h-24 object-contain' />
-                    <img src='https://gajananskilltech.com/assets/client2-DXKEmoBJ.png' alt='' className='w-24 h-24 object-contain' />
-                    <img src='https://gajananskilltech.com/assets/client3-Dk7MsZdZ.png' alt='' className='w-24 h-24 object-contain' />
-                    <img src='https://gajananskilltech.com/assets/client4-C3ZZO9cV.png' alt='' className='w-24 h-24 object-contain' />
-                    <img src='https://gajananskilltech.com/assets/client5-HJq4oPNj.png' alt='' className='w-24 h-24 object-contain' />
-                    <img src='https://gajananskilltech.com/assets/client6-ItF5svo9.png' alt='' className='w-24 h-24 object-contain' />
+                    <img src='https://gajananskilltech.com/src/assets/client1-DQm5_JKM.png' alt='' className='w-24 h-24 object-contain' />
+                    <img src='https://gajananskilltech.com/src/assets/client2-DXKEmoBJ.png' alt='' className='w-24 h-24 object-contain' />
+                    <img src='https://gajananskilltech.com/src/assets/client3-Dk7MsZdZ.png' alt='' className='w-24 h-24 object-contain' />
+                    <img src='https://gajananskilltech.com/src/assets/client4-C3ZZO9cV.png' alt='' className='w-24 h-24 object-contain' />
+                    <img src='https://gajananskilltech.com/src/assets/client5-HJq4oPNj.png' alt='' className='w-24 h-24 object-contain' />
+                    <img src='https://gajananskilltech.com/src/assets/client6-ItF5svo9.png' alt='' className='w-24 h-24 object-contain' />
                 </div>
             </header>
 
@@ -36,7 +36,7 @@ const JobPortalUI = () => {
                     </p>
 
                     <img
-                        src="https://gajananskilltech.com/assets/bgbgbg-DOR9Ixw9.jpeg"
+                        src="https://gajananskilltech.com/src/assets/bgbgbg-DOR9Ixw9.jpeg"
                         alt="Professional woman on call"
                         className="rounded-2xl shadow-lg flex-1 xl:max-w-xl"
                     />

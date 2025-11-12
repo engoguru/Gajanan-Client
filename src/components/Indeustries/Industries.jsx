@@ -4,7 +4,7 @@ const industries = [
     { title: 'Telecommunication', imageUrl: 'https://anjaneyauniversity.ac.in/uploads/51ba570fe68fc088e0a942bdf8700cdce7eb8b1d/1678529179et2.jpeg' },
     { title: 'Banking & Finance', imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsWhKXo6Eu2nOCpW07bZm7Og3ji942gYZDSA&s' },
     { title: 'Healthcare', imageUrl: 'https://images.news18.com/ibnlive/uploads/2022/01/hospital-16412674244x3.jpg' },
-    { title: 'Tech Hiring', imageUrl: 'https://hiretechtalent.com/wp-content/themes/hiretechtalent/assets/images/talent/banner-image.svg' },
+    { title: 'Tech Hiring', imageUrl: 'https://hiretechtalent.com/wp-content/themes/hiretechtalent/src/assets/images/talent/banner-image.svg' },
     { title: 'Energy & Utilities', imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuseZn6qsk0dl5gGVFXd9P50G976ODeAUc1w&s' },
     { title: 'Education', imageUrl: 'https://habitatbroward.org/wp-content/uploads/2020/01/10-Benefits-Showing-Why-Education-Is-Important-to-Our-Society.jpg' },
 ];

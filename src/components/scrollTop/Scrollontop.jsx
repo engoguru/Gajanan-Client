@@ -36,10 +36,10 @@ const ScrollToTop = () => {
         <div className="fixed bottom-6 right-10 z-50" ref={btnRef}>
             <button
                 onClick={scrollToTop}
-                className="relative cursor-pointer flex items-center justify-center w-16 h-16 border-2 border-[#F65024] rounded-full shadow-lg text-white bg-[#F65024] transition-all"
+                className="relative cursor-pointer flex items-center justify-center w-16 h-16 border-2 border-teal-500 rounded-full shadow-lg text-white bg-teal-500 transition-all"
             >
                 {visible && (
-                    <span className="absolute inset-0 bg-[#F65024] rounded-full animate-[ping_2.5s_ease-in-out_infinite]"></span>
+                    <span className="absolute inset-0 bg-teal-500 rounded-full animate-[ping_2.5s_ease-in-out_infinite]"></span>
                 )}
 
                 <span className="relative flex items-center justify-center w-full h-full rounded-full">

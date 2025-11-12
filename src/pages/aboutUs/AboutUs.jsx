@@ -1,12 +1,12 @@
 import React from 'react'
-import HeroCarousel from '../../components/banner/HeroCarousel'
-import CommittedSection from '../../components/committed/CommittedSection'
+
+import Aboutusmain from './Aboutusmai'
+
 
 const AboutUs = () => {
   return (
     <>
-        <HeroCarousel />
-        <CommittedSection />
+      <Aboutusmain />
     </>
   )
 }

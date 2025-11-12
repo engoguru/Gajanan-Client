@@ -10,7 +10,11 @@ import {
 } from 'react-icons/fa';
 
 const Footer = () => (
-  <footer className="bg-primary text-white pt-12 pb-6 px-6">
+  <footer className=" text-white pt-12 pb-6 px-6"
+  style={{
+    backgroundImage: "url(/footerBg.webp)"
+  }}
+  >
     <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
       {/* About Column */}
       <div>
@@ -77,6 +81,9 @@ const Footer = () => (
 
       {/* Contact & Social Column */}
       <div>
+        <div>
+          <img src='/logo.png' alt=''  className='w-44 mb-5 object-cover h-32 ' />
+        </div>
         <div className="flex space-x-4 mb-6">
           <a href="#" className="hover:text-gray-300"><FaFacebookF size={20} /></a>
           <a href="#" className="hover:text-gray-300"><FaInstagram size={20} /></a>
@@ -85,18 +92,10 @@ const Footer = () => (
           <a href="#" className="hover:text-gray-300"><FaYoutube size={20} /></a>
         </div>
         <div className="flex items-center text-gray-300 mb-4">
-          <FaPhoneAlt className="mr-2" /> +91-8593531311
+          <FaPhoneAlt className="mr-2" /> +91-88511 75405
         </div>
         <div className="flex items-center text-gray-300 mb-6">
-          <FaEnvelope className="mr-2" /> support@getwork.org
-        </div>
-        <div className="flex space-x-4">
-          <a href="#">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" className="h-10" />
-          </a>
-          <a href="#">
-            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" className="h-10" />
-          </a>
+          <FaEnvelope className="mr-2" /> gajananskilltech@gmail.com
         </div>
       </div>
     </div>

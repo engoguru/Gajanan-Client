@@ -2,9 +2,10 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Eye, EyeOff } from 'lucide-react';
 import { IoClose } from 'react-icons/io5';
-import logo from '../../assets/logo.png';
-import signupImg from '../../assets/signupImg.gif';
+import logo from '/logo.png';
+import signupImg from '/signupImg.gif';
 import { Base_url } from '../../utils/Baseurl';
+import { useNavigate } from 'react-router-dom';
 
 const roles = [
   { value: 'Employer', label: 'Employer' },
@@ -12,7 +13,6 @@ const roles = [
   { value: 'College', label: 'College' },
   { value: 'Skill Development Agency', label: 'Skill Development Agency' },
 ];
-
 const roleMapping = {
   Employer: 'employer',
   'Job Seeker': 'jobseeker',
@@ -21,6 +21,7 @@ const roleMapping = {
 };
 
 const SignupModal = ({ onClose, openSignIn, setIsSigninOpen }) => {
+  const navigate = useNavigate()
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -95,7 +96,7 @@ const SignupModal = ({ onClose, openSignIn, setIsSigninOpen }) => {
         acceptTerms: formData.termsAccepted,
       };
 
-      const res = await fetch(`${Base_url}/register`, {
+      const res = await fetch(`${Base_url}/api/auth/register`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
@@ -120,14 +121,14 @@ const SignupModal = ({ onClose, openSignIn, setIsSigninOpen }) => {
     setOtpLoading(true);
     setApiError('');
     try {
-      const res = await fetch(`${Base_url}/verify-otp`, {
+      const res = await fetch(`${Base_url}/api/auth/verify-otp`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: formData.email, otp }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.message || 'OTP verification failed');
-      setIsSigninOpen(true)
+      openSignIn()
     } catch (err) {
       setApiError(err.message);
     } finally {
