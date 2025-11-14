@@ -92,11 +92,19 @@ const Footer = () => (
           <a href="#" className="hover:text-gray-300"><FaYoutube size={20} /></a>
         </div>
         <div className="flex items-center text-gray-300 mb-4">
-          <FaPhoneAlt className="mr-2" /> +91-88511 75405
-        </div>
-        <div className="flex items-center text-gray-300 mb-6">
-          <FaEnvelope className="mr-2" /> gajananskilltech@gmail.com
-        </div>
+  <FaPhoneAlt className="mr-2" />
+  <a href="tel:+918851175405" className="hover:text-white">
+    +91-88511 75405
+  </a>
+</div>
+
+<div className="flex items-center text-gray-300 mb-6">
+  <FaEnvelope className="mr-2" />
+  <a href="mailto:gajananskilltech@gmail.com" className="hover:text-white">
+    gajananskilltech@gmail.com
+  </a>
+</div>
+
       </div>
     </div>
 

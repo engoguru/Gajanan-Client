@@ -1,4 +1,4 @@
-import React from "react";
+import React,{useState} from "react";
 import { motion } from "framer-motion";
 import bannerBg from "/banner.webp";
 import banRightImg from "/banRightImg.png";
@@ -6,7 +6,7 @@ import { Bookmark } from "lucide-react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
-
+import { useNavigate } from "react-router-dom";
 const leftVariants = { hidden: {}, visible: { transition: { staggerChildren: 0.15, delayChildren: 0.1 } } };
 const fadeInUp = { hidden: { opacity: 0, y: 44 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: "easeOut" } } };
 const rightVariants = { hidden: { opacity: 0, x: 40 }, visible: { opacity: 1, x: 0, transition: { duration: 0.85, type: "spring" } } };
@@ -21,7 +21,16 @@ const highlights = [
   "End-to-End Support: Mobilization, Training, Certification, Placement",
 ];
 
-const HeroCarousel = () => {
+const   HeroCarousel = () => {
+   const [query, setQuery] = useState("");
+  const navigate = useNavigate();
+
+  
+  const handleSearch = () => {
+    if (query.trim()) {
+      navigate(`/all-job?query=${encodeURIComponent(query)}`);
+    }
+  };
   return (
     <div
       className="relative w-full min-h-[100vh] flex items-center overflow-hidden"
@@ -74,6 +83,8 @@ const HeroCarousel = () => {
                   className="flex-1 outline-none border-none text-base bg-transparent px-2 py-2 md:py-3 focus:ring-2 focus:ring-teal-400 rounded-xl transition"
                   placeholder="What jobs are you looking for?"
                   aria-label="Job Search"
+                  value={query}
+        onChange={(e) => setQuery(e.target.value)}
                 />
                 <motion.button
                   whileTap={{ scale: 0.96 }}
@@ -85,7 +96,7 @@ const HeroCarousel = () => {
                       <circle cx="8" cy="8" r="7" />
                       <path d="M14 14l-3-3" />
                     </svg>
-                    <span className="text-sm md:text-base">Search</span>
+                    <span className="text-sm md:text-base"  onClick={handleSearch}>Search</span>
                   </span>
                 </motion.button>
               </div>

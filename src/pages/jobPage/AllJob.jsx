@@ -3,18 +3,21 @@ import { useDispatch, useSelector } from "react-redux";
 import Jobfilter from "./Jobfilter";
 import JobList from "./JobList";
 import { fetchJobs } from "../../redux/slice/Jobsslice";
+import { useSearchParams } from "react-router-dom";
 
 const AllJob = () => {
   const dispatch = useDispatch();
+ const [searchParams] = useSearchParams();
+const queryValue = searchParams.get("query");
   const { items, loading } = useSelector((state) => state?.jobs);
-
+console.log(query,"erhf")
   // 🔹 Filters (controlled by JobFilter)
   const [filters, setFilters] = useState({
     category: "",
     search: "",
     jobType: "",
   });
-console.log(filters,"shsfjvcj")
+
   // ✅ Fetch jobs whenever filters change
   useEffect(() => {
     dispatch(fetchJobs(filters));

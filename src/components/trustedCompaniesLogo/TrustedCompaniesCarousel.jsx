@@ -47,7 +47,7 @@ const TrustedCompaniesCarousel = () => {
             className="flex items-center"
           >
             <span className="text-lg md:text-xl font-medium text-gray-800 mr-4 px-2">
-              Our Trusted Company
+              Our Trusted Partners
             </span>
             <span className="h-0.5 w-24 bg-cyan-200 rounded"></span>
           </motion.div>
